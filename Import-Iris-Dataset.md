@@ -6,7 +6,7 @@ https://beta.dolthub.com/repositories/Liquidata/classified-iris-measurements
 
 And clone it with:
 
-dolt clone Liquidata/classified-iris-measurements
+```dolt clone Liquidata/classified-iris-measurements```
 
 Here is what I did.
 
