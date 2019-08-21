@@ -18,7 +18,7 @@ Here is what I did.
 
 4. I added column headers sepal_length, sepal_width, petal_length, petal_width, and class
 
-5. I added a column named measurement_id and made it sequentially increase as the primary key*
+5. I added a column named measurement_id and made it sequentially increase as the primary key[^1]
 
 6. I created a new directory named iris-classified-measurements and cd to it
 
@@ -54,4 +54,4 @@ So, I ran ```dolt sql -q  'CREATE TABLE {Insert above}'```
 
 15. I pushed master to remote: ```dolt push origin master```
 
-* I debated making the primary key a hash of the five values or a sequentially increasing integer. Dolt uses primary key to detect conflicts. So if this dataset changes, say 50 more measurements are added. If I download that new dataset, I need to make sure the current measurements are labeled 1-150 in the exact same way and the new 50 measurements get new measurement ids. That likely means the data needs to be sorted in the exact same way which may be unlikely as this file seems sorted by class. It would be a bit of effort to reimport that new dataset because of this. So, the hash method would protect against this because the key would just be the product of all 5 other columns but I could not have duplicate rows. Because this is a supervised learning dataset, I know duplicate rows are useful so I opted for measurement id.
+[^1]: I debated making the primary key a hash of the five values or a sequentially increasing integer. Dolt uses primary key to detect conflicts. So if this dataset changes, say 50 more measurements are added. If I download that new dataset, I need to make sure the current measurements are labeled 1-150 in the exact same way and the new 50 measurements get new measurement ids. That likely means the data needs to be sorted in the exact same way which may be unlikely as this file seems sorted by class. It would be a bit of effort to reimport that new dataset because of this. So, the hash method would protect against this because the key would just be the product of all 5 other columns but I could not have duplicate rows. Because this is a supervised learning dataset, I know duplicate rows are useful so I opted for measurement id.
