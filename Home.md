@@ -6,4 +6,4 @@ We are going to build out this wiki with Dolt documentation. Right now, Dolt and
 
 # Examples
 
-[Importing Iris Dataset](importirisdataset.md)
+[Importing Iris Dataset](Import Iris Dataset)
