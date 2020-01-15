@@ -8,16 +8,16 @@ That said, we're here to help. Mail dolthub-interest@liquidata.co with any quest
 
 # The command line
 
-[dolt add](dolt_add.md)
-[dolt blame](dolt_blame.md)
-[dolt branch](dolt_branch.md)
-[dolt checkout](dolt_checkout.md)
-[dolt clone](dolt_clone.md)
-[dolt commit](dolt_commit.md)
-[dolt config](dolt_config.md)
-[dolt conflicts cat](dolt_conflict_cat.md)
-[dolt conflicts resolve](dolt_conflicts_resolve.md)
+* [dolt add](dolt_add)
+* [dolt blame](dolt_blame)
+* [dolt branch](dolt_branch)
+* [dolt checkout](dolt_checkout)
+* [dolt clone](dolt_clone)
+* [dolt commit](dolt_commit)
+* [dolt config](dolt_config)
+* [dolt conflicts cat](dolt_conflict_cat)
+* [dolt conflicts resolve](dolt_conflicts_resolve)
 
 # Examples
 
-[Importing Iris Dataset](Import-Iris-Dataset.md)
+[Importing Iris Dataset](Import-Iris-Dataset)
