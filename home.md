@@ -8,6 +8,15 @@ That said, we're here to help. Mail dolthub-interest@liquidata.co with any quest
 
 # The command line
 
+* [dolt add](dolt_add)
+* [dolt blame](dolt_blame)
+* [dolt branch](dolt_branch)
+* [dolt checkout](dolt_checkout)
+* [dolt clone](dolt_clone)
+* [dolt commit](dolt_commit)
+* [dolt config](dolt_config)
+* [dolt conflicts cat](dolt_conflicts_cat)
+* [dolt conflicts resolve](dolt_conflicts_resolve)
 * [dolt creds ls](dolt_creds_ls)
 * [dolt creds new](dolt_creds_new)
 * [dolt creds rm](dolt_creds_rm)
