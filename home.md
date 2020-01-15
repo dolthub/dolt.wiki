@@ -6,6 +6,18 @@ We are going to build out this wiki with Dolt documentation. Right now, Dolt and
 
 That said, we're here to help. Mail dolthub-interest@liquidata.co with any questions and we'll respond promptly.
 
+# The command line
+
+[dolt add](dolt_add.md)
+[dolt blame](dolt_blame.md)
+[dolt branch](dolt_branch.md)
+[dolt checkout](dolt_checkout.md)
+[dolt clone](dolt_clone.md)
+[dolt commit](dolt_commit.md)
+[dolt config](dolt_config.md)
+[dolt conflicts cat](dolt_conflict_cat.md)
+[dolt conflicts resolve](dolt_conflicts_resolve.md)
+
 # Examples
 
-[Importing Iris Dataset](Import-Iris-Dataset)
+[Importing Iris Dataset](Import-Iris-Dataset.md)
