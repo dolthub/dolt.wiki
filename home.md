@@ -6,7 +6,7 @@ We are going to build out this wiki with Dolt documentation. Right now, Dolt and
 
 That said, we're here to help. Mail dolthub-interest@liquidata.co with any questions and we'll respond promptly.
 
-# The command line
+# Command Line Usage
 
 Description and usage details for each command can be found [here](command_line)
 
