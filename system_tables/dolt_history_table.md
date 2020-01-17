@@ -74,7 +74,7 @@ Taking the above table as an example.  If the data inside dates for each commit 
 * At commit "A" the state data from 1790
 * At commit "B" the state data from 1800
 * At commit "C" the state data from 1800
-* At commit "D" the state data from 1800
+* At commit "D" the state data from 1810
 
 ```sql
 SELECT *
