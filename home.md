@@ -8,11 +8,11 @@ That said, we're here to help. Mail dolthub-interest@liquidata.co with any quest
 
 # Command Line Usage
 
-Description and usage details for each command can be found [here](dolt_commands/command_line_index)
+Description and usage details for each command can be found [here](command_line_index)
 
 # System tables
 
-Dolt exposes much of it's functionality through system tables.  See the [documentation](system_tables/system_tables_index)
+Dolt exposes much of it's functionality through system tables.  See the [documentation](system_tables_index)
 
 # Examples
 
