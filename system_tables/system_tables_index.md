@@ -1,4 +1,4 @@
 ## System Tables
-* [dolt\_log](st_dolt_log)
-* [dolt\_diff\_\*](st_dolt_diff)
-* [dolt\_history\_*](st_dolt_history)
+* [dolt\_log](dolt_log_table)
+* [dolt\_diff\_\*](dolt_diff_table)
+* [dolt\_history\_*](dolt_history_table)
