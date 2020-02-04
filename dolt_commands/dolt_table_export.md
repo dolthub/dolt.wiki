@@ -12,7 +12,7 @@ dolt table export [-f] [-pk <field>] [-schema <file>] [-map <file>] [-continue] 
 
 dolt table export will export the contents of &lt;table&gt; to &lt;file&gt;
 
-See the help for <b>dolt table import</b> as the options are the same.
+See the help for **dolt table import** as the options are the same.
 
 ## Options
 

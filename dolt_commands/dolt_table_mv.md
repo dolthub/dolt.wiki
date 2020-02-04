@@ -12,12 +12,12 @@ dolt table mv [-f] <oldtable> <newtable>
 
 
 The dolt table mv command will rename a table. If a table exists with the target name this command will 
-fail unless the <b>--force|-f</b> flag is provided.  In that case the table at the target location will be overwritten 
+fail unless the **--force|-f** flag is provided.  In that case the table at the target location will be overwritten 
 by the table being renamed.
 
-The result is equivalent of running <b>dolt table cp &lt;old&gt; &lt;new&gt;</b> followed by <b>dolt table rm &lt;old&gt;</b>, resulting 
-in a new table and a deleted table in the working set. These changes can be staged using <b>dolt add</b> and committed
-using <b>dolt commit</b>.
+The result is equivalent of running **dolt table cp &lt;old&gt; &lt;new&gt;** followed by **dolt table rm &lt;old&gt;**, resulting 
+in a new table and a deleted table in the working set. These changes can be staged using **dolt add** and committed
+using **dolt commit**.
 
 ## Options
 

@@ -12,13 +12,13 @@ dolt table import -r [--map <file>] [--file-type <type>] <table> <file>
 
 ## Description
 
-If <b>--create-table | -c</b> is given the operation will create &lt;table&gt; and import the contents of file into it.  If a
-table already exists at this location then the operation will fail, unless the <b>--force | -f</b> flag is provided. The
+If **--create-table | -c** is given the operation will create &lt;table&gt; and import the contents of file into it.  If a
+table already exists at this location then the operation will fail, unless the **--force | -f** flag is provided. The
 force flag forces the existing table to be overwritten.
 
 The schema for the new table can be specified explicitly by providing a schema definition file, or will be inferred 
 from the imported file.  All schemas, inferred or explicitly defined must define a primary key.  If the file format 
-being imported does not support defining a primary key, then the <b>--pk</b> parameter must supply the name of the 
+being imported does not support defining a primary key, then the **--pk** parameter must supply the name of the 
 field that should be used as the primary key.
 
 Schema definition files are json files in the format:
@@ -39,18 +39,18 @@ FIELD_NAME is the name of a column in a row and can be any valid string
 KIND must be a supported noms kind (bool, string, uuid, uint, int, float)
 INTEGER_FIELD_INDEX must be the 0 based index of the primary key in the "fields" array
 
-If <b>--update-table | -u</b> is given the operation will update &lt;table&gt; with the contents of file. The table's existing 
+If **--update-table | -u** is given the operation will update &lt;table&gt; with the contents of file. The table's existing 
 schema will be used, and field names will be used to match file fields with table fields unless a mapping file is specified.
 
-During import, if there is an error importing any row, the import will be aborted by default.  Use the <b>--continue</b>
+During import, if there is an error importing any row, the import will be aborted by default.  Use the **--continue**
 flag to continue importing when an error is encountered.
 
-If <b>--replace-table | -r</b> is given the operation will replace &lt;table&gt; with the contents of the file. The table's
+If **--replace-table | -r** is given the operation will replace &lt;table&gt; with the contents of the file. The table's
 existing schema will be used, and field names will be used to match file fields with table fields unless a mapping file is
 specified.
 
 If the schema for the existing table does not match the schema for the new file, the import will be aborted by default. To
-overwrite both the table and the schema, use <b>-c -f</b>.
+overwrite both the table and the schema, use **-c -f**.
 
 A mapping file can be used to map fields between the file being imported and the table being written to.  This can 
 be used when creating a new table, or updating or replacing an existing table.
@@ -65,7 +65,7 @@ A mapping file is json in the format:
 where source_field_name is the name of a field in the file being imported and dest_field_name is the name of a field in the table being imported to.
 
 In create, update, and replace scenarios the file's extension is used to infer the type of the file.  If a file does not 
-have the expected extension then the <b>--file-type</b> parameter should be used to explicitly define the format of 
+have the expected extension then the **--file-type** parameter should be used to explicitly define the format of 
 the file in one of the supported formats (csv, psv, json, xlsx).  For files separated by a delimiter other than a 
 ',' (type csv) or a '|' (type psv), the --delim parameter can be used to specify a delimeter
 

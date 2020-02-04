@@ -14,7 +14,7 @@ dolt remote remove <name>
 
 With no arguments, shows a list of existing remotes. Several subcommands are available to perform operations on the remotes.
 
-<b>add</b>
+**add**
 Adds a remote named &lt;name&gt; for the repository at &lt;url&gt;. The command dolt fetch &lt;name&gt; can then be used to create and update remote-tracking branches &lt;name&gt;/&lt;branch&gt;.
 
 The &lt;url&gt; parameter supports url schemes of http, https, aws, gs, and file.  If a url scheme does not prefix the url then https is assumed.  If the &lt;url&gt; paramenter is in the format &lt;organization&gt;/&lt;repository&gt; then dolt will use the remotes.default_host from your configuration file (Which will be dolthub.com unless changed).
@@ -30,7 +30,7 @@ aws-creds-type specifies the means by which credentials should be retrieved in o
 GCP remote urls should be of the form gs://gcs-bucket/database and will use the credentials setup using the gcloud command line available from Google
 The local filesystem can be used as a remote by providing a repository url in the format file://absolute path. Seehttps://en.wikipedia.org/wiki/File_URI_scheme for details.
 
-<b>remove, rm</b>
+**remove, rm**
 Remove the remote named &lt;name&gt;. All remote-tracking branches and configuration settingsfor the remote are removed.
 
 ## Options

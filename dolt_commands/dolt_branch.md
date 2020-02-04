@@ -14,17 +14,17 @@ dolt branch -d [-f] <branchname>...
 
 ## Description
 
-If <b>--list</b> is given, or if there are no non-option arguments, existing branches are listed; the current branch will be highlighted with an asterisk. 
+If **--list** is given, or if there are no non-option arguments, existing branches are listed; the current branch will be highlighted with an asterisk. 
 
-The command's second form creates a new branch head named &lt;branchname&gt; which points to the current <b>HEAD</b>, or &lt;start-point&gt; if given.
+The command's second form creates a new branch head named &lt;branchname&gt; which points to the current **HEAD**, or &lt;start-point&gt; if given.
 
 Note that this will create the new branch, but it will not switch the working tree to it; use "dolt checkout &lt;newbranch&gt;" to switch to the new branch.
 
-With a <b>-m</b>, &lt;oldbranch&gt; will be renamed to &lt;newbranch&gt;. If &lt;newbranch&gt; exists, -f must be used to force the rename to happen.
+With a **-m**, &lt;oldbranch&gt; will be renamed to &lt;newbranch&gt;. If &lt;newbranch&gt; exists, -f must be used to force the rename to happen.
 
-The <b>-c</b> options have the exact same semantics as <b>-m</b>, except instead of the branch being renamed it will be copied to a new name.
+The **-c** options have the exact same semantics as **-m**, except instead of the branch being renamed it will be copied to a new name.
 
-With a <b>-d</b>, &lt;branchname&gt; will be deleted. You may specify more than one branch for deletion.
+With a **-d**, &lt;branchname&gt; will be deleted. You may specify more than one branch for deletion.
 
 ## Options
 

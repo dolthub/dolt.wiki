@@ -17,13 +17,13 @@ dolt reset &lt;tables&gt;...
 	This form resets the values for all staged &lt;tables&gt; to their values at HEAD. (It does not affect the working tree or
 	the current branch.)
 
-	This means that </b>dolt reset &lt;tables&gt;</b> is the opposite of <b>dolt add &lt;tables&gt;</b>.
+	This means that **dolt reset &lt;tables&gt;** is the opposite of **dolt add &lt;tables&gt;**.
 
-	After running <b>dolt reset &lt;tables&gt;</b> to update the staged tables, you can use <b>dolt checkout</b> to check the
+	After running **dolt reset &lt;tables&gt;** to update the staged tables, you can use **dolt checkout** to check the
 	contents out of the staged tables to the working tables.
 
 dolt reset .
-	This form resets <b>all</b> staged tables to their values at HEAD. It is the opposite of <b>dolt add .</b>
+	This form resets **all** staged tables to their values at HEAD. It is the opposite of **dolt add .**
 
 ## Options
 

@@ -10,7 +10,7 @@ dolt table rm <table>...
 
 ## Description
 
-dolt table rm removes table(s) from the working set.  These changes can be staged using <b>dolt add</b> and committed using <b>dolt commit</b>
+dolt table rm removes table(s) from the working set.  These changes can be staged using **dolt add** and committed using **dolt commit**
 
 ## Options
 

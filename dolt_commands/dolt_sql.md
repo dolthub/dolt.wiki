@@ -7,6 +7,7 @@ dolt sql - Runs a SQL query
 ```sh
 dolt sql 
 dolt sql -q <query>
+dolt sql -q <query> -r <result format>
 ```
 
 ## Description
@@ -29,4 +30,7 @@ Known limitations:
 
 -q &lt;SQL query to run&gt;, --query=&lt;SQL query to run&gt;
 Runs a single query and exits
+
+-r &lt;Result output format&gt;, --result-format=&lt;Result output format&gt;
+How to format result output. Valid values are tabular, csv. Defaults to tabular. 
 

@@ -22,9 +22,9 @@ dolt diff [--options] &lt;commit&gt; [&lt;tables&gt;...]
 dolt diff [--options] &lt;commit&gt; &lt;commit&gt; [&lt;tables&gt;...]
    This is to view the changes between two arbitrary &lt;commit&gt;.
 
-The diffs displayed can be limited to show the first N by providing the parameter <b>--limit N</b> where N is the number of diffs to display.
+The diffs displayed can be limited to show the first N by providing the parameter **--limit N** where N is the number of diffs to display.
 
-In order to filter which diffs are displayed <b>--where key=value</b> can be used.  The key in this case would be either to_COLUMN_NAME or from_COLUMN_NAME. where from_COLUMN_NAME=value would filter based on the original value and to_COLUMN_NAME would select based on its updated value.
+In order to filter which diffs are displayed **--where key=value** can be used.  The key in this case would be either to_COLUMN_NAME or from_COLUMN_NAME. where from_COLUMN_NAME=value would filter based on the original value and to_COLUMN_NAME would select based on its updated value.
 
 
 ## Options

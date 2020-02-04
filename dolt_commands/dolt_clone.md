@@ -12,7 +12,7 @@ dolt clone [-remote <remote>] [-branch <branch>]  [--aws-region <region>] [--aws
 
 Clones a repository into a newly created directory, creates remote-tracking branches for each branch in the cloned repository (visible using dolt branch -a), and creates and checks out an initial branch that is forked from the cloned repository's currently active branch.
 
-After the clone, a plain <b>dolt fetch</b> without arguments will update all the remote-tracking branches, and a <b>dolt pull</b> without arguments will in addition merge the remote branch into the current branch
+After the clone, a plain **dolt fetch** without arguments will update all the remote-tracking branches, and a **dolt pull** without arguments will in addition merge the remote branch into the current branch
 
 This default configuration is achieved by creating references to the remote branch heads under refs/remotes/origin and by creating a remote named 'origin'.
 
