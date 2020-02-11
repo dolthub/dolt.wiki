@@ -3,6 +3,7 @@
   * [dolt\_log](dolt_log_table)
   * [dolt\_diff\_\*](dolt_diff_table)
   * [dolt\_history\_*](dolt_history_table)
+  * [dolt_docs](dolt_docs)
 * [Command Line Usage](command_line_index)
   * [dolt init](dolt_init)
   * [dolt status](dolt_status)
